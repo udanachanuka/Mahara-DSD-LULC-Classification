@@ -59,7 +59,7 @@ This project presents a **Supervised Land Use and Land Cover (LULC)** classifica
 ---
 
 ## 7. Spatial Interpretation Report
-- **Full Interpretation Document (PDF):** [LULC Interpretation of Mahara DSD](PDF/LULC%20Interpretaion%20of%20Mahara%20DSD.pdf)
+- **Full Interpretation Document (PDF):** [LULC Interpretation of Mahara DSD](https://github.com/udanachanuka/Mahara-DSD-LULC-Classification/blob/main/PDF/LULC%20Intepretaion%20of%20Mahara%20DSD.pdf)
 ---
 
 ## 8. Repository Contents
