@@ -60,9 +60,6 @@ This project presents a **Supervised Land Use and Land Cover (LULC)** classifica
 
 ## 7. Spatial Interpretation Report
 - **Full Interpretation Document (PDF):** [LULC Interpretation of Mahara DSD](PDF/LULC%20Interpretaion%20of%20Mahara%20DSD.pdf)
-
-> *(Optional: Oyage PDF eke thiyena main points tikath methanata paste karanna puluvan — ethakota link eka click nokarath kattiya kiyawanna gannawa.)*
-
 ---
 
 ## 8. Repository Contents
