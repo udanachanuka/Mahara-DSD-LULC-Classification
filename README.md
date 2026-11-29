@@ -54,7 +54,7 @@ This project presents a **Supervised Land Use and Land Cover (LULC)** classifica
 
 | Dissolve by Classes | Overall Polygon Area | Area of Each Class |
 | :---: | :---: | :---: |
-| ![Dissolve Classes](Screenshots/Dissolve%20the%20Acording%20to%20classes.png) | ![Overall Area](Screenshots/Overall%20Area%20of%20LULC%20Polygon.png) | ![Class Area](Screenshots/Area%20of%20Each%20Classes.png) |
+| ![Dissolve Classes](Screenshots/Dissolve%20the%20Acording%20to%20classes.png) | ![Class Area](Screenshots/Overall%20Area%20of%20LULC%20Polygon.png) | ![Overall Area](Screenshots/Area%20of%20Each%20Classes.png) |
 
 ---
 
