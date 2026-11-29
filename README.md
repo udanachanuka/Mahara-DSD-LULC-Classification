@@ -52,7 +52,7 @@ This project presents a **Supervised Land Use and Land Cover (LULC)** classifica
 | :---: | :---: |
 | ![Attribute Table](Screenshots/Attribute%20Table%20of%20TIF(LULC).png) | ![Convert Polygon](Screenshots/Convert%20the%20Polygon%20and%20Assign%20the%20classes.png) |
 
-| Dissolve by Classes | Overall Polygon Area | Area of Each Class |
+| Dissolve by Classes |Area of Each Class |  Overall Polygon Area  |
 | :---: | :---: | :---: |
 | ![Dissolve Classes](Screenshots/Dissolve%20the%20Acording%20to%20classes.png) | ![Class Area](Screenshots/Area%20of%20Each%20Classes.png) | ![Overall Area](Screenshots/Overall%20Area%20of%20LULC%20Polygon.png) |
 
