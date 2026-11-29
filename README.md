@@ -74,4 +74,3 @@ This project presents a **Supervised Land Use and Land Cover (LULC)** classifica
 **Chanuka Udana**  
 *Geography & Spatial Science Undergraduate | GIS & Remote Sensing*  
 - **GitHub:** [github.com/udanachanuka](https://github.com/udanachanuka)
-- **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/your-public-profile-slug/)
